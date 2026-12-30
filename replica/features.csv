@@ -1,0 +1,11 @@
+feature,area,priority,original,clone,notes
+Sticky Navbar with Cascading Projects & Gallery Dropdowns,Navigation,must,yes,yes,HOME / ABOUT US / PROJECTS (Villas -> Anvaya; Open Plots -> Ananta/Green Fields/Dhatri) / GALLERY (Videos) / BLOGS / CONTACT US + ASSOCIATE LOGIN
+Mobile Floating Translucent Drawer with Inline Accordions,Navigation,must,yes,yes,390px drawer with crimson active state & red left accent line
+Editorial Serif Hero with Cycling Subheadline (No CTAs),Hero,must,yes,yes,Playfair Display H1 + cycling gold H3 above entrance gate artwork
+Our Portfolio (Apartments / Luxury Villas / Approved Open Plots),Portfolio,must,yes,yes,Desktop 3-col grid + mobile stacked-card fan over wavy contour SVG
+Our Impact Animated Counters (15+ / 1500+ / 10+ / 4),Impact,must,yes,yes,Scroll-triggered count-up with centered circular emblem
+The Sri Vaarahi Advantage (01-06 Hover-Reveal Cards),Advantage,must,yes,yes,Desktop hover-expand descriptions; mobile always visible
+Dark Projects Showcase Slider (Ananta & Green Fields Phase 3),Projects,must,yes,yes,Dark #0A0A0A band with tilted showcase card and thumbnail selectors
+Testimonials Carousel with Emblem & Crimson/Gold Arrows,Testimonials,must,yes,yes,4 verified 5-star reviews over diagonal-striped light backdrop
+4-Column Crimson Footer with Gold Top Border,Footer,must,yes,yes,Brand/Socials + Quick Links + Office Map + Contact Us
+All Subpages (/aboutus /anvayavillas /projects/[slug] /gallery/videos /blogs /contactus /termsandconditions /privacypolicy),Pages,must,yes,yes,Full HTTP 200 subpage parity with inquiry forms

@@ -1,0 +1,13 @@
+:root {
+  --tv-primary: #0f766e;
+  --tv-primary-dark: #0d5c56;
+  --tv-secondary: #15803d;
+  --tv-accent: #d97706;
+  --tv-bg: #ffffff;
+  --tv-surface: #f8f9fa;
+  --tv-surface-mint: #ecfdf5;
+  --tv-footer-bg: #111827;
+  --tv-text: #111827;
+  --tv-text-muted: #4b5563;
+  --tv-border: #e5e7eb;
+}
