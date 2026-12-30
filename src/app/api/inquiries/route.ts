@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { createClient } from '@supabase/supabase-js';
 import { getSupabaseServerClient } from '@/lib/supabase';
 
 export async function POST(req: Request) {
@@ -65,7 +66,16 @@ export async function GET(req: Request) {
     return NextResponse.json({ error: 'Invalid session token' }, { status: 401 });
   }
 
-  const { data, error } = await supabase
+  const authedClient = createClient(
+    process.env.NEXT_PUBLIC_SUPABASE_URL!,
+    process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+    {
+      global: { headers: { Authorization: `Bearer ${token}` } },
+      auth: { persistSession: false, autoRefreshToken: false },
+    }
+  );
+
+  const { data, error } = await authedClient
     .from('inquiries')
     .select('*')
     .order('created_at', { ascending: false })
